@@ -4,9 +4,17 @@
     <head>
         <meta charset="utf-8">
         <title>Cream Center - Catering Services Website Template</title>
-        <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
         <meta content="" name="keywords">
         <meta content="" name="description">
+
+        <!-- Performance optimizations -->
+        <link rel="dns-prefetch" href="//use.fontawesome.com">
+        <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+        
+        <!-- Preload critical resources -->
+        <link rel="preload" href="css/bootstrap.min.css" as="style">
+        <link rel="preload" href="css/style.css" as="style">
 
         <!-- Google Web Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,16 +105,16 @@
 
 
         <!-- Hero Start -->
-        <div class="container-fluid bg-light py-6 my-6 mt-0 hero-section">
+        <div class="container-fluid bg-light py-4 my-4 mt-0 hero-section">
             <div class="container">
-                <div class="row g-5 align-items-center">
+                <div class="row g-4 align-items-center">
                     <div class="col-lg-7 col-md-12 col-sm-12">
-                        <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-4 animated bounceInDown">Welcome to Cream Center</small>
-                        <h1 class="display-1 mb-4 animated bounceInDown">Book <span class="text-primary">Cream</span>Center For Your Dream Event</h1>
-                        <p class="lead mb-4 animated bounceInUp">Experience exceptional catering services with our professional team and delicious menu options.</p>
-                        <div class="d-flex flex-column flex-sm-row gap-3 animated bounceInLeft">
-                            <a href="" class="btn btn-primary border-0 rounded-pill py-3 px-4 px-md-5">Book Now</a>
-                            <a href="" class="btn btn-outline-primary border-2 rounded-pill py-3 px-4 px-md-5">Know More</a>
+                        <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-3 py-1 mb-3 animated bounceInDown">Welcome to Cream Center</small>
+                        <h1 class="display-1 mb-3 animated bounceInDown">Book <span class="text-primary">Cream</span>Center For Your Dream Event</h1>
+                        <p class="lead mb-3 animated bounceInUp">Experience exceptional catering services with our professional team and delicious menu options.</p>
+                        <div class="d-flex flex-column flex-sm-row gap-2 animated bounceInLeft">
+                            <a href="" class="btn btn-primary border-0 rounded-pill py-2 px-3 px-md-4">Book Now</a>
+                            <a href="" class="btn btn-outline-primary border-2 rounded-pill py-2 px-3 px-md-4">Know More</a>
                         </div>
                     </div>
                     <div class="col-lg-5 col-md-12 col-sm-12">
@@ -119,19 +127,19 @@
 
 
         <!-- About Satrt -->
-        <div class="container-fluid py-6">
+        <div class="container-fluid py-4 about-section">
             <div class="container">
-                <div class="row g-5 align-items-center">
+                <div class="row g-4 align-items-center">
                     <div class="col-lg-5 wow bounceInUp" data-wow-delay="0.1s">
                         <img src="img/about.jpg" class="img-fluid rounded" alt="">
                     </div>
                     <div class="col-lg-7 wow bounceInUp" data-wow-delay="0.3s">
-                        <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">About Us</small>
-                        <h1 class="display-5 mb-4">Trusted By 200 + satisfied clients</h1>
-                        <p class="mb-4">Consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore eit esdioilore magna aliqua. Ut enim ad minim veniam, 
+                        <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-3 py-1 mb-3">About Us</small>
+                        <h1 class="display-5 mb-3">Trusted By 200 + satisfied clients</h1>
+                        <p class="mb-3">Consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore eit esdioilore magna aliqua. Ut enim ad minim veniam, 
                             quis nostrud exercitation ullaemco laboeeiris nisi ut aliquip ex ea commodo consequat. Duis aute irure 
                             dolor iesdein reprehendeerit in voluptate velit esse cillum dolore.</p>
-                        <div class="row g-4 text-dark mb-5">
+                        <div class="row g-3 text-dark mb-4">
                             <div class="col-sm-6">
                                 <i class="fas fa-share text-primary me-2"></i>Fresh and Fast food Delivery
                             </div>
@@ -145,7 +153,7 @@
                                 <i class="fas fa-share text-primary me-2"></i>Delicious Deals for Delicious Meals
                             </div>
                         </div>
-                        <a href="" class="btn btn-primary py-3 px-5 rounded-pill">About Us<i class="fas fa-arrow-right ps-2"></i></a>
+                        <a href="" class="btn btn-primary py-2 px-4 rounded-pill">About Us<i class="fas fa-arrow-right ps-2"></i></a>
                     </div>
                 </div>
             </div>
@@ -1583,16 +1591,16 @@
 
         
         <!-- JavaScript Libraries -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="lib/wow/wow.min.js"></script>
-        <script src="lib/easing/easing.min.js"></script>
-        <script src="lib/waypoints/waypoints.min.js"></script>
-        <script src="lib/counterup/counterup.min.js"></script>
-        <script src="lib/lightbox/js/lightbox.min.js"></script>
-        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js" defer></script>
+        <script src="lib/wow/wow.min.js" defer></script>
+        <script src="lib/easing/easing.min.js" defer></script>
+        <script src="lib/waypoints/waypoints.min.js" defer></script>
+        <script src="lib/counterup/counterup.min.js" defer></script>
+        <script src="lib/lightbox/js/lightbox.min.js" defer></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js" defer></script>
 
         <!-- Template Javascript -->
-        <script src="js/main.js"></script>
+        <script src="js/main.js" defer></script>
     </body>
 </html>

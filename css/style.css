@@ -5,15 +5,14 @@
     visibility: hidden;
     transition: opacity .8s ease-out, visibility 0s linear .5s;
     z-index: 99999;
- }
+}
 
- #spinner.show {
-     transition: opacity .8s ease-out, visibility 0s linear .0s;
-     visibility: visible;
-     opacity: 1;
- }
+#spinner.show {
+    transition: opacity .8s ease-out, visibility 0s linear .0s;
+    visibility: visible;
+    opacity: 1;
+}
 /*** Spinner End ***/
-
 
 .back-to-top {
     position: fixed;
@@ -23,30 +22,29 @@
 }
 
 h1, h2, h3, .h1, .h2, .h3 {
-    font-weight: 400 !important;
-    font-family: 'Playball', cursive !important;
+    font-weight: 400;
+    font-family: 'Playball', cursive;
 }
 
 h4, h5, h6, .h4, .h5, .h6 {
-    font-weight: 600 !important;
-    font-family: 'Open Sans', sans-serif !important;
+    font-weight: 600;
+    font-family: 'Open Sans', sans-serif;
 }
 
 .my-6 {
-    margin-top: 6rem;
-    margin-bottom: 6rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
 }
 
 .py-6 {
-    padding-top: 6rem;
-    padding-bottom: 6rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
 }
 
 .wow,
 .animated {
-    animation-duration: 2s !important;
+    animation-duration: 2s;
 }
-
 
 /*** Button Start ***/
 .btn.btn-primary {
@@ -54,8 +52,8 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 
 .btn.btn-primary:hover {
-    background: var(--bs-dark) !important;
-    color: var(--bs-primary) !important;
+    background: var(--bs-dark);
+    color: var(--bs-primary);
 }
 
 .btn {
@@ -94,7 +92,6 @@ h4, h5, h6, .h4, .h5, .h6 {
     font-weight: normal;
 }
 /*** Button End ***/
-
 
 /*** Navbar Start ***/
 .nav-bar {
@@ -151,10 +148,9 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 /*** Navbar End ***/
 
-
 /*** Events Start ***/
 .event .tab-class .nav-item a.active {
-    background: var(--bs-primary) !important;
+    background: var(--bs-primary);
 }
 
 .event .event-img .event-overlay {
@@ -174,7 +170,6 @@ h4, h5, h6, .h4, .h5, .h6 {
     opacity: 1;
 }
 /*** Events End ***/
-
 
 /*** service start ***/
 .service .service-item {
@@ -213,7 +208,7 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 
 .service-item:hover .service-content-icon i {
-    color: var(--bs-dark) !important;
+    color: var(--bs-dark);
 }
 
 .service-item:hover .service-content-icon p {
@@ -226,21 +221,19 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 
 .service-item .service-content-icon a.btn-primary {
-    transition: 1s !important;
+    transition: 1s;
 }
 /*** Services End ***/
 
-
 /*** Menu Start ***/
 .menu .nav-item a.active {
-    background: var(--bs-primary) !important;
+    background: var(--bs-primary);
 }
 
 .menu .menu-item .border-bottom {
-    border-bottom-style: dashed !important;
+    border-bottom-style: dashed;
 }
 /*** Menu End ***/
-
 
 /*** Youtube Video start ***/
 .video {
@@ -324,7 +317,6 @@ h4, h5, h6, .h4, .h5, .h6 {
         transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1);
         opacity: 1;
     }
-
     100% {
         transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1.5);
         opacity: 0;
@@ -361,7 +353,6 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 /*** Youtube Video End ***/
 
-
 /*** Blog Start ***/
 .blog-item {
     position: relative;
@@ -386,10 +377,9 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 
 .blog-item:hover .blog-content a.btn h5 {
-    color: var(--bs-primary) !important;
+    color: var(--bs-primary);
 }
 /*** Blog End ***/
-
 
 /*** Team Start ***/
 .team-item {
@@ -418,8 +408,8 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 
 .team-item:hover .team-content {
-    background: var(--bs-primary) !important;
-    color: var(--bs-dark) !important;
+    background: var(--bs-primary);
+    color: var(--bs-dark);
 }
 
 .team-item .team-content h4,
@@ -428,14 +418,13 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 
 .team-item:hover .team-content h4 {
-    color: var(--bs-dark) !important;
+    color: var(--bs-dark);
 }
 
 .team-item:hover .team-content p {
     color: var(--bs-white);
 }
 /*** Team End ***/
-
 
 /*** testimonial Start ***/
 .testimonial-item {
@@ -449,540 +438,255 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 
 .testimonial-carousel.owl-rtl .testimonial-item {
-    direction: ltr !important;
+    direction: ltr;
 }
 /*** testimonial End ***/
-
 
 /*** Contact start ***/
 .contact-form {
     box-shadow: 0 0 45px rgba(0, 0, 0, .08);
 }
-
 /*** Contact End ***/
-
 
 /*** Footer Start ***/
 .footer .footer-item a.text-body:hover {
-    color: var(--bs-primary) !important;
+    color: var(--bs-primary);
 }
 /*** Footer End ***/
 
-/*** Responsive Design Start ***/
-/* Mobile First Responsive Design */
+/*** Performance Optimizations ***/
+* {
+    box-sizing: border-box;
+}
 
-/* Extra Small devices (phones, 576px and down) */
+/* Optimized responsive design */
 @media (max-width: 575.98px) {
-    .navbar-brand h1 {
-        font-size: 1.5rem !important;
-    }
-    
-    .display-1 {
-        font-size: 2.5rem !important;
-    }
-    
-    .display-2 {
-        font-size: 2rem !important;
-    }
-    
-    .display-3 {
-        font-size: 1.75rem !important;
-    }
-    
-    .py-6 {
-        padding-top: 3rem !important;
-        padding-bottom: 3rem !important;
-    }
-    
-    .my-6 {
-        margin-top: 3rem !important;
-        margin-bottom: 3rem !important;
-    }
-    
-    .btn {
-        padding: 0.5rem 1rem !important;
-        font-size: 0.9rem !important;
-    }
-    
-    .btn-lg {
-        padding: 0.75rem 1.5rem !important;
-        font-size: 1rem !important;
-    }
-    
-    .navbar .navbar-nav .nav-link {
-        font-size: 16px !important;
-        padding: 8px 10px !important;
-    }
-    
-    .hero-section h1 {
-        font-size: 2rem !important;
-        line-height: 1.2 !important;
-    }
-    
-    .hero-section p {
-        font-size: 1rem !important;
-    }
-    
-    .service-item, .team-item, .blog-item {
-        margin-bottom: 2rem !important;
-    }
-    
-    .footer-item {
-        text-align: center !important;
-        margin-bottom: 2rem !important;
-    }
-    
-    .back-to-top {
-        right: 15px !important;
-        bottom: 15px !important;
-    }
-    
-    .btn-square {
-        width: 28px !important;
-        height: 28px !important;
-    }
-    
-    .btn-sm-square {
-        width: 32px !important;
-        height: 32px !important;
-    }
-    
-    .btn-md-square {
-        width: 36px !important;
-        height: 36px !important;
-    }
-    
-    .btn-lg-square {
-        width: 44px !important;
-        height: 44px !important;
-    }
+    .navbar-brand h1 { font-size: 1.5rem; }
+    .display-1 { font-size: 2.5rem; }
+    .display-2 { font-size: 2rem; }
+    .display-3 { font-size: 1.75rem; }
+    .py-6 { padding: 2rem 0; }
+    .my-6 { margin: 2rem 0; }
+    .btn { padding: 0.5rem 1rem; font-size: 0.9rem; }
+    .btn-lg { padding: 0.75rem 1.5rem; font-size: 1rem; }
+    .navbar .navbar-nav .nav-link { font-size: 16px; padding: 8px 10px; }
+    .hero-section h1 { font-size: 2rem; line-height: 1.2; }
+    .hero-section p { font-size: 1rem; }
+    .service-item, .team-item, .blog-item { margin-bottom: 2rem; }
+    .footer-item { text-align: center; margin-bottom: 2rem; }
+    .back-to-top { right: 15px; bottom: 15px; }
+    .btn-square { width: 28px; height: 28px; }
+    .btn-sm-square { width: 32px; height: 32px; }
+    .btn-md-square { width: 36px; height: 36px; }
+    .btn-lg-square { width: 44px; height: 44px; }
+    .container { padding: 0 1rem; }
+    .row { margin: 0 -0.5rem; }
+    .col, [class*="col-"] { padding: 0 0.5rem; }
+    .form-control { font-size: 16px; }
+    .form-control-lg { font-size: 18px; }
+    .input-group { flex-direction: column; }
+    .input-group > * { margin-bottom: 0.5rem; }
+    .modal-dialog { margin: 0.5rem; }
+    .modal-content { border-radius: 8px; }
+    .modal-header, .modal-body, .modal-footer { padding: 1rem; }
+    .btn { width: 100%; margin-bottom: 0.5rem; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+    .d-flex.flex-column.flex-sm-row .btn { width: auto; }
+    .nav-link { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+    .dropdown-item { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-5 { margin-bottom: 1.5rem; }
+    .py-4 { padding: 1.5rem 0; }
+    .py-5 { padding: 2rem 0; }
+    .container-fluid { padding: 0 0.5rem; }
 }
 
-/* Small devices (landscape phones, 576px and up) */
 @media (min-width: 576px) and (max-width: 767.98px) {
-    .navbar-brand h1 {
-        font-size: 1.75rem !important;
-    }
-    
-    .display-1 {
-        font-size: 3rem !important;
-    }
-    
-    .display-2 {
-        font-size: 2.5rem !important;
-    }
-    
-    .display-3 {
-        font-size: 2rem !important;
-    }
-    
-    .py-6 {
-        padding-top: 4rem !important;
-        padding-bottom: 4rem !important;
-    }
-    
-    .my-6 {
-        margin-top: 4rem !important;
-        margin-bottom: 4rem !important;
-    }
-    
-    .hero-section h1 {
-        font-size: 2.5rem !important;
-    }
-    
-    .service-item, .team-item, .blog-item {
-        margin-bottom: 2.5rem !important;
-    }
+    .navbar-brand h1 { font-size: 1.75rem; }
+    .display-1 { font-size: 3rem; }
+    .display-2 { font-size: 2.5rem; }
+    .display-3 { font-size: 2rem; }
+    .py-6 { padding: 2.5rem 0; }
+    .my-6 { margin: 2.5rem 0; }
+    .hero-section h1 { font-size: 2.5rem; }
+    .service-item, .team-item, .blog-item { margin-bottom: 2.5rem; }
+    .col-sm-6 { flex: 0 0 50%; max-width: 50%; }
+    .col-sm-12 { flex: 0 0 100%; max-width: 100%; }
+    .text-center-sm { text-align: center; }
+    .text-left-sm { text-align: left; }
+    .carousel-item { height: 300px; }
+    .carousel-caption { padding: 1rem; }
+    .carousel-caption h5 { font-size: 1.25rem; }
+    .carousel-caption p { font-size: 0.9rem; }
+    .table-responsive { font-size: 0.9rem; }
+    .table td, .table th { padding: 0.5rem; }
+    .btn { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+    .nav-link { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+    .dropdown-item { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-5 { margin-bottom: 1.5rem; }
+    .py-4 { padding: 1.5rem 0; }
+    .py-5 { padding: 2rem 0; }
+    .container-fluid { padding: 0 0.5rem; }
+    .row { margin: 0 -0.5rem; }
+    .col, [class*="col-"] { padding: 0 0.5rem; }
 }
 
-/* Medium devices (tablets, 768px and up) */
 @media (min-width: 768px) and (max-width: 991.98px) {
-    .navbar-brand h1 {
-        font-size: 2rem !important;
-    }
-    
-    .display-1 {
-        font-size: 3.5rem !important;
-    }
-    
-    .display-2 {
-        font-size: 3rem !important;
-    }
-    
-    .display-3 {
-        font-size: 2.5rem !important;
-    }
-    
-    .py-6 {
-        padding-top: 5rem !important;
-        padding-bottom: 5rem !important;
-    }
-    
-    .my-6 {
-        margin-top: 5rem !important;
-        margin-bottom: 5rem !important;
-    }
-    
-    .hero-section h1 {
-        font-size: 3rem !important;
-    }
-    
-    .navbar .navbar-nav .nav-link {
-        font-size: 16px !important;
-    }
+    .navbar-brand h1 { font-size: 2rem; }
+    .display-1 { font-size: 3.5rem; }
+    .display-2 { font-size: 3rem; }
+    .display-3 { font-size: 2.5rem; }
+    .py-6 { padding: 3rem 0; }
+    .my-6 { margin: 3rem 0; }
+    .hero-section h1 { font-size: 3rem; }
+    .navbar .navbar-nav .nav-link { font-size: 16px; }
+    .col-md-12 { flex: 0 0 100%; max-width: 100%; }
+    .container { max-width: 720px; }
 }
 
-/* Large devices (desktops, 992px and up) */
 @media (min-width: 992px) and (max-width: 1199.98px) {
-    .navbar-brand h1 {
-        font-size: 2.25rem !important;
-    }
-    
-    .display-1 {
-        font-size: 4rem !important;
-    }
-    
-    .display-2 {
-        font-size: 3.5rem !important;
-    }
-    
-    .display-3 {
-        font-size: 3rem !important;
-    }
-    
-    .hero-section h1 {
-        font-size: 3.5rem !important;
-    }
+    .navbar-brand h1 { font-size: 2.25rem; }
+    .display-1 { font-size: 4rem; }
+    .display-2 { font-size: 3.5rem; }
+    .display-3 { font-size: 3rem; }
+    .hero-section h1 { font-size: 3.5rem; }
+    .col-lg-5 { flex: 0 0 41.666667%; max-width: 41.666667%; }
+    .col-lg-7 { flex: 0 0 58.333333%; max-width: 58.333333%; }
+    .col-lg-12 { flex: 0 0 100%; max-width: 100%; }
+    .container { max-width: 960px; }
 }
 
-/* Extra large devices (large desktops, 1200px and up) */
 @media (min-width: 1200px) {
-    .navbar-brand h1 {
-        font-size: 2.5rem !important;
-    }
-    
-    .display-1 {
-        font-size: 4.5rem !important;
-    }
-    
-    .display-2 {
-        font-size: 4rem !important;
-    }
-    
-    .display-3 {
-        font-size: 3.5rem !important;
-    }
-    
-    .hero-section h1 {
-        font-size: 4rem !important;
-    }
+    .navbar-brand h1 { font-size: 2.5rem; }
+    .display-1 { font-size: 4.5rem; }
+    .display-2 { font-size: 4rem; }
+    .display-3 { font-size: 3.5rem; }
+    .hero-section h1 { font-size: 4rem; }
+    .container { max-width: 1140px; }
 }
 
-/* Ultra wide screens (1400px and up) */
 @media (min-width: 1400px) {
-    .container {
-        max-width: 1320px !important;
-    }
-    
-    .display-1 {
-        font-size: 5rem !important;
-    }
-    
-    .display-2 {
-        font-size: 4.5rem !important;
-    }
-    
-    .display-3 {
-        font-size: 4rem !important;
-    }
-    
-    .hero-section h1 {
-        font-size: 4.5rem !important;
-    }
+    .container { max-width: 1320px; }
+    .display-1 { font-size: 5rem; }
+    .display-2 { font-size: 4.5rem; }
+    .display-3 { font-size: 4rem; }
+    .hero-section h1 { font-size: 4.5rem; }
 }
 
-/* Responsive Navigation */
+/* Mobile navigation */
 @media (max-width: 991.98px) {
     .navbar-collapse {
-        background: rgba(255, 252, 248, 0.95) !important;
-        backdrop-filter: blur(10px) !important;
-        border-radius: 8px !important;
-        margin-top: 1rem !important;
-        padding: 1rem !important;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+        background: rgba(255, 252, 248, 0.95);
+        backdrop-filter: blur(10px);
+        border-radius: 8px;
+        margin-top: 1rem;
+        padding: 1rem;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
     }
-    
-    .navbar-nav {
-        text-align: center !important;
-    }
-    
-    .navbar-nav .nav-item {
-        margin: 0.5rem 0 !important;
-    }
-    
-    .dropdown-menu {
-        border: none !important;
-        background: transparent !important;
-        box-shadow: none !important;
-        text-align: center !important;
-    }
-    
-    .dropdown-item {
-        padding: 0.5rem 1rem !important;
-        border-radius: 4px !important;
-    }
-    
-    .dropdown-item:hover {
-        background: var(--bs-primary) !important;
-        color: white !important;
-    }
+    .navbar-nav { text-align: center; width: 100%; }
+    .navbar-nav .nav-item { margin: 0.5rem 0; width: 100%; text-align: center; }
+    .navbar-nav .nav-link { width: 100%; padding: 1rem; }
+    .dropdown-menu { border: none; background: transparent; box-shadow: none; text-align: center; }
+    .dropdown-item { padding: 0.5rem 1rem; border-radius: 4px; }
+    .dropdown-item:hover { background: var(--bs-primary); color: white; }
 }
 
-/* Responsive Images */
+/* Responsive images and media */
 @media (max-width: 767.98px) {
-    img {
-        max-width: 100% !important;
-        height: auto !important;
-    }
-    
-    .hero-section img {
-        margin-top: 2rem !important;
-    }
-    
-    .service-item img,
-    .team-item img,
-    .blog-item img {
-        width: 100% !important;
-        height: 200px !important;
-        object-fit: cover !important;
-    }
+    img { max-width: 100%; height: auto; }
+    .hero-section img { margin-top: 2rem; }
+    .service-item img, .team-item img, .blog-item img { width: 100%; height: 200px; object-fit: cover; }
 }
 
-/* Responsive Forms */
-@media (max-width: 575.98px) {
-    .form-control {
-        font-size: 16px !important; /* Prevents zoom on iOS */
-    }
-    
-    .form-control-lg {
-        font-size: 18px !important;
-    }
-    
-    .input-group {
-        flex-direction: column !important;
-    }
-    
-    .input-group > * {
-        margin-bottom: 0.5rem !important;
-    }
+/* Container and grid optimizations */
+.container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
 }
 
-/* Responsive Tables */
-@media (max-width: 767.98px) {
-    .table-responsive {
-        font-size: 0.9rem !important;
-    }
-    
-    .table td,
-    .table th {
-        padding: 0.5rem !important;
-    }
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -15px;
+    margin-right: -15px;
 }
 
-/* Responsive Modals */
-@media (max-width: 575.98px) {
-    .modal-dialog {
-        margin: 0.5rem !important;
-    }
-    
-    .modal-content {
-        border-radius: 8px !important;
-    }
-    
-    .modal-header {
-        padding: 1rem !important;
-    }
-    
-    .modal-body {
-        padding: 1rem !important;
-    }
-    
-    .modal-footer {
-        padding: 1rem !important;
-    }
+.col, [class*="col-"] {
+    position: relative;
+    width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
 }
 
-/* Responsive Carousel */
-@media (max-width: 767.98px) {
-    .carousel-item {
-        height: 300px !important;
-    }
-    
-    .carousel-caption {
-        padding: 1rem !important;
-    }
-    
-    .carousel-caption h5 {
-        font-size: 1.25rem !important;
-    }
-    
-    .carousel-caption p {
-        font-size: 0.9rem !important;
-    }
+/* Responsive utilities */
+.container-fluid {
+    padding-left: 1rem;
+    padding-right: 1rem;
 }
 
-/* Responsive Grid Adjustments */
-@media (max-width: 575.98px) {
-    .row {
-        margin-left: -0.5rem !important;
-        margin-right: -0.5rem !important;
-    }
-    
-    .col,
-    .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
-    .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
-        padding-left: 0.5rem !important;
-        padding-right: 0.5rem !important;
-    }
+.container-fluid + .container-fluid {
+    margin-top: 1rem;
 }
 
-/* Touch-friendly elements for mobile */
-@media (max-width: 767.98px) {
-    .btn {
-        min-height: 44px !important; /* Minimum touch target size */
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-    }
-    
-    .nav-link {
-        min-height: 44px !important;
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-    }
-    
-    .dropdown-item {
-        min-height: 44px !important;
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-    }
+/* Spacing optimizations */
+.mb-4 { margin-bottom: 1.5rem; }
+.mb-5 { margin-bottom: 2rem; }
+.mt-4 { margin-top: 1.5rem; }
+.mt-5 { margin-top: 2rem; }
+.py-4 { padding-top: 2rem; padding-bottom: 2rem; }
+.py-5 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+
+.card, .service-item, .team-item, .blog-item {
+    margin-bottom: 1.5rem;
+}
+
+.footer-item {
+    margin-bottom: 1.5rem;
+}
+
+.navbar-nav .nav-item {
+    margin: 0.25rem 0;
+}
+
+.btn {
+    margin-bottom: 0.5rem;
+}
+
+.btn + .btn {
+    margin-left: 0.5rem;
+}
+
+/* Performance enhancements */
+.navbar.scrolled {
+    background: rgba(255, 252, 248, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.btn:focus, .nav-link:focus, .form-control:focus {
+    outline: 2px solid var(--bs-primary);
+    outline-offset: 2px;
+}
+
+.form-control:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.2rem rgba(212, 167, 98, 0.25);
 }
 
 /* Print styles */
 @media print {
-    .navbar,
-    .footer,
-    .back-to-top,
-    .btn {
-        display: none !important;
-    }
-    
-    body {
-        font-size: 12pt !important;
-        line-height: 1.4 !important;
-    }
-    
-    h1, h2, h3, h4, h5, h6 {
-        page-break-after: avoid !important;
-    }
-    
-    img {
-        max-width: 100% !important;
-        page-break-inside: avoid !important;
-    }
+    .navbar, .footer, .back-to-top, .btn { display: none; }
+    body { font-size: 12pt; line-height: 1.4; }
+    h1, h2, h3, h4, h5, h6 { page-break-after: avoid; }
+    img { max-width: 100%; page-break-inside: avoid; }
 }
-
-/* Additional responsive enhancements */
-.navbar.scrolled {
-    background: rgba(255, 252, 248, 0.95) !important;
-    backdrop-filter: blur(10px) !important;
-    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1) !important;
-    transition: all 0.3s ease !important;
-}
-
-/* Smooth scrolling for better mobile experience */
-html {
-    scroll-behavior: smooth !important;
-}
-
-/* Better focus states for accessibility */
-.btn:focus,
-.nav-link:focus,
-.form-control:focus {
-    outline: 2px solid var(--bs-primary) !important;
-    outline-offset: 2px !important;
-}
-
-/* Loading states for images */
-img:not(.loaded) {
-    opacity: 0 !important;
-    transition: opacity 0.3s ease-in-out !important;
-}
-
-img.loaded {
-    opacity: 1 !important;
-}
-
-/* Form focus states */
-.form-control:focus {
-    border-color: var(--bs-primary) !important;
-    box-shadow: 0 0 0 0.2rem rgba(212, 167, 98, 0.25) !important;
-}
-
-/* Responsive spacing utilities */
-@media (max-width: 575.98px) {
-    .container {
-        padding-left: 1rem !important;
-        padding-right: 1rem !important;
-    }
-    
-    .row {
-        margin-left: -0.5rem !important;
-        margin-right: -0.5rem !important;
-    }
-    
-    .col,
-    [class*="col-"] {
-        padding-left: 0.5rem !important;
-        padding-right: 0.5rem !important;
-    }
-}
-
-/* CSS Custom Properties for responsive design */
-:root {
-    --responsive-font-size: 16px;
-    --mobile-padding: 1rem;
-    --tablet-padding: 2rem;
-    --desktop-padding: 3rem;
-}
-
-/* Responsive typography */
-@media (max-width: 575.98px) {
-    :root {
-        --responsive-font-size: 14px;
-    }
-}
-
-@media (min-width: 576px) and (max-width: 767.98px) {
-    :root {
-        --responsive-font-size: 15px;
-    }
-}
-
-@media (min-width: 768px) {
-    :root {
-        --responsive-font-size: 16px;
-    }
-}
-
-/* Apply responsive font size */
-body {
-    font-size: var(--responsive-font-size) !important;
-}
-
-/*** Responsive Design End ***/
 
 
 
